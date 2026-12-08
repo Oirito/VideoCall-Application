@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "http-status": "^2.1.0"
+  }
+}
